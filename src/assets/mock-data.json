@@ -1,0 +1,296 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Riya Sharma",
+      "email": "riya@example.com",
+      "phone": "9876543210",
+      "password": "pass1234",
+      "address": "123, MG Road, Bangalore, Karnataka 560001",
+      "created_at": "2025-08-31T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Arjun Patel",
+      "email": "arjun@example.com",
+      "phone": "9876543211",
+      "password": "password123",
+      "address": "456, Brigade Road, Bangalore, Karnataka 560025",
+      "created_at": "2025-09-01T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Sneha Reddy",
+      "email": "sneha@example.com",
+      "phone": "9876543212",
+      "password": "sneha123",
+      "address": "789, Koramangala, Bangalore, Karnataka 560034",
+      "created_at": "2025-09-02T14:15:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Burgers",
+      "description": "Juicy and delicious burgers with fresh ingredients",
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Pizzas",
+      "description": "Wood-fired pizzas with authentic Italian flavors",
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Indian Cuisine",
+      "description": "Traditional Indian dishes with authentic spices",
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Chinese",
+      "description": "Popular Chinese dishes and noodles",
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Desserts",
+      "description": "Sweet treats and desserts to satisfy your cravings",
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "name": "Beverages",
+      "description": "Refreshing drinks and beverages",
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": 101,
+      "category_id": 1,
+      "name": "Classic Cheese Burger",
+      "description": "Beef patty with melted cheese, lettuce, tomato, onions and our special sauce",
+      "price": 199.00,
+      "image": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 102,
+      "category_id": 1,
+      "name": "Chicken Deluxe Burger",
+      "description": "Grilled chicken breast with avocado, bacon, and honey mustard",
+      "price": 249.00,
+      "image": "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    },
+    {
+      "id": 103,
+      "category_id": 1,
+      "name": "Veggie Supreme Burger",
+      "description": "Plant-based patty with grilled vegetables and vegan cheese",
+      "price": 179.00,
+      "image": "https://images.pexels.com/photos/1639565/pexels-photo-1639565.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T06:00:00Z"
+    },
+    {
+      "id": 201,
+      "category_id": 2,
+      "name": "Margherita Pizza",
+      "description": "Classic pizza with tomato sauce, fresh mozzarella, and basil",
+      "price": 299.00,
+      "image": "https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 202,
+      "category_id": 2,
+      "name": "Pepperoni Pizza",
+      "description": "Spicy pepperoni with mozzarella cheese and tomato sauce",
+      "price": 399.00,
+      "image": "https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    },
+    {
+      "id": 203,
+      "category_id": 2,
+      "name": "Veggie Supreme Pizza",
+      "description": "Bell peppers, mushrooms, onions, olives, and tomatoes",
+      "price": 349.00,
+      "image": "https://images.pexels.com/photos/1435903/pexels-photo-1435903.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": false,
+      "created_at": "2025-03-10T06:00:00Z"
+    },
+    {
+      "id": 301,
+      "category_id": 3,
+      "name": "Butter Chicken",
+      "description": "Creamy tomato-based curry with tender chicken pieces",
+      "price": 279.00,
+      "image": "https://images.pexels.com/photos/2474658/pexels-photo-2474658.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 302,
+      "category_id": 3,
+      "name": "Paneer Tikka Masala",
+      "description": "Grilled cottage cheese in rich and creamy tomato gravy",
+      "price": 249.00,
+      "image": "https://images.pexels.com/photos/4518844/pexels-photo-4518844.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    },
+    {
+      "id": 303,
+      "category_id": 3,
+      "name": "Biryani Special",
+      "description": "Aromatic basmati rice with tender meat and authentic spices",
+      "price": 329.00,
+      "image": "https://images.pexels.com/photos/8112180/pexels-photo-8112180.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T06:00:00Z"
+    },
+    {
+      "id": 401,
+      "category_id": 4,
+      "name": "Hakka Noodles",
+      "description": "Stir-fried noodles with vegetables and soy sauce",
+      "price": 189.00,
+      "image": "https://images.pexels.com/photos/4518844/pexels-photo-4518844.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 402,
+      "category_id": 4,
+      "name": "Sweet & Sour Chicken",
+      "description": "Crispy chicken in tangy sweet and sour sauce",
+      "price": 239.00,
+      "image": "https://images.pexels.com/photos/2456435/pexels-photo-2456435.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    },
+    {
+      "id": 501,
+      "category_id": 5,
+      "name": "Chocolate Brownie",
+      "description": "Rich and fudgy chocolate brownie with vanilla ice cream",
+      "price": 129.00,
+      "image": "https://images.pexels.com/photos/1055270/pexels-photo-1055270.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 502,
+      "category_id": 5,
+      "name": "Tiramisu",
+      "description": "Classic Italian dessert with coffee-soaked ladyfingers",
+      "price": 159.00,
+      "image": "https://images.pexels.com/photos/4913394/pexels-photo-4913394.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    },
+    {
+      "id": 601,
+      "category_id": 6,
+      "name": "Fresh Mango Lassi",
+      "description": "Traditional yogurt-based drink with fresh mango",
+      "price": 89.00,
+      "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:00:00Z"
+    },
+    {
+      "id": 602,
+      "category_id": 6,
+      "name": "Cold Coffee",
+      "description": "Refreshing iced coffee with whipped cream",
+      "price": 99.00,
+      "image": "https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "availability": true,
+      "created_at": "2025-03-10T05:30:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "total_amount": 698.00,
+      "status": "Completed",
+      "payment_method": "Cash",
+      "payment_status": "Paid",
+      "order_type": "Delivery",
+      "created_at": "2025-08-20T12:34:00Z",
+      "orderItems": [
+        { "menu_item_id": 101, "quantity": 1, "price": 199.00 },
+        { "menu_item_id": 201, "quantity": 1, "price": 299.00 },
+        { "menu_item_id": 501, "quantity": 1, "price": 129.00 }
+      ]
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "total_amount": 448.00,
+      "status": "Preparing",
+      "payment_method": "UPI",
+      "payment_status": "Paid",
+      "order_type": "Delivery",
+      "created_at": "2025-09-15T18:22:00Z",
+      "orderItems": [
+        { "menu_item_id": 102, "quantity": 1, "price": 249.00 },
+        { "menu_item_id": 202, "quantity": 1, "price": 399.00 }
+      ]
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "total_amount": 567.00,
+      "status": "Completed",
+      "payment_method": "Card",
+      "payment_status": "Paid",
+      "order_type": "Pickup",
+      "created_at": "2025-09-10T15:45:00Z",
+      "orderItems": [
+        { "menu_item_id": 301, "quantity": 1, "price": 279.00 },
+        { "menu_item_id": 302, "quantity": 1, "price": 249.00 },
+        { "menu_item_id": 601, "quantity": 1, "price": 89.00 }
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "id": 1,
+      "code": "WELCOME10",
+      "discount_type": "Percentage",
+      "discount_value": 10.0,
+      "expiry_date": "2026-01-01",
+      "active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "code": "SAVE50",
+      "discount_type": "Fixed",
+      "discount_value": 50.0,
+      "expiry_date": "2025-12-31",
+      "active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "code": "NEWUSER",
+      "discount_type": "Percentage",
+      "discount_value": 15.0,
+      "expiry_date": "2025-12-31",
+      "active": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+
+<div class="container">
+  <h2>Admin - Manage Food</h2>
+
+  <!-- Success/Error Message -->
+  <div *ngIf="message" [ngClass]="{'success-msg': messageType==='success', 'error-msg': messageType==='error'}"
+    class="message-box">
+    {{ message }}
+  </div>
+
+  <!-- Add / Edit Form -->
+  <form (ngSubmit)="isEditing ? updateFood() : addFood()" class="box">
+    <div class="form-row">
+    <label for="name">Food Name</label>
+    <input type="text" id="name" [(ngModel)]="food.name" name="name" placeholder="Type food name" required>
+  </div>
+
+  <div class="form-row">
+    <label for="type">Type</label>
+    <select id="type" [(ngModel)]="food.type" name="type" required>
+      <option value="">-- Select Type --</option>
+      <option value="Veg">Veg</option>
+      <option value="Non-Veg">Non-Veg</option>
+    </select>
+  </div>
+
+  <div class="form-row">
+    <label for="price">Price</label>
+    <input type="number" id="price" [(ngModel)]="food.price" name="price" placeholder="Type Price" required>
+  </div>
+
+  <div class="form-row">
+    <label for="quantity">Quantity</label>
+    <input type="number" id="quantity" [(ngModel)]="food.quantity" name="quantity" placeholder="Enter Quantity" required>
+  </div>
+
+  <div class="form-row">
+    <label for="active">Status</label>
+    <select id="active" [(ngModel)]="food.active" name="active">
+      <option value="">-- Select Status --</option>
+      <option [value]="true">Active</option>
+      <option [value]="false">Inactive</option>
+    </select>
+  </div>
+
+  <div class="form-row">
+    <label for="description">Description</label>
+    <input type="text" id="description" [(ngModel)]="food.description" name="description" placeholder="Type Description">
+  </div>
+
+    <!-- Existing Image Preview -->
+    <div class="form-row">
+    <label for="image">Upload Image</label>
+<div *ngIf="isEditing && food.imagePath" class="image-preview">
+  <p>Current Image (click to view):</p>
+  <img [src]="'https://test.autmdu.in/uploads/' + food.imagePath.split('/').pop()"
+       alt="Food"
+       width="120"
+       height="120"
+       style="cursor:pointer"
+       (click)="openImage(food.imagePath)">
+</div>
+</div>
+
+
+    <!-- File upload -->
+    <input type="file" (change)="onFileSelected($event)" [required]="!isEditing">
+
+    <button type="submit">{{ isEditing ? 'Update Food' : 'Add Food' }}</button>
+    <button type="button" (click)="resetForm()">Reset</button>
+  </form>
+
+  <hr>
+
+<div class="container">
+<h2>{{ owner?.store_name || owner?.username }} - Menu Items</h2>
+
+  <div *ngIf="message" [ngClass]="{'success-msg': messageType==='success','error-msg': messageType==='error'}" class="message-box">
+    {{ message }}
+  </div>
+
+  <div class="food-grid">
+    <div *ngFor="let f of foods" class="food-card">
+      <img *ngIf="f.imagePath" [src]="getImageUrl(f.imagePath)" alt="{{f.name}}" class="food-image">
+
+      <div class="food-info">
+        <h3>{{ f.name }}</h3>
+        <p><strong>Type:</strong> {{ f.type }}</p>
+        <p><strong>Description:</strong> {{ f.description }}</p>
+        <p><strong>Price:</strong> ₹{{ f.price }}</p>
+        <p><strong>Status:</strong> {{ f.active ? 'Active' : 'Inactive' }}</p>
+      </div>
+
+      <div class="food-actions">
+        <button (click)="editFood(f)">Edit</button>
+        <button (click)="deleteFood(f.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <p *ngIf="foods.length === 0" style="text-align:center; margin-top:20px;">No food items available.</p>
+</div>
+
+</div>

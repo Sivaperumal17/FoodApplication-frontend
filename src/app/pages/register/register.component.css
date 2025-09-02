@@ -1,0 +1,97 @@
+
+    .register-page {
+      padding: 60px 0;
+      min-height: calc(100vh - 140px);
+      display: flex;
+      align-items: center;
+    }
+
+    .register-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .register-card {
+      padding: 40px;
+      max-width: 450px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .register-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .register-header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .register-header p {
+      color: #666;
+      font-size: 16px;
+    }
+
+    .register-btn {
+      width: 100%;
+      font-size: 18px;
+      padding: 16px;
+      margin-top: 20px;
+    }
+
+    .loading-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .register-footer {
+      text-align: center;
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid #e9ecef;
+    }
+
+    .login-link {
+      color: #ff6b35;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .login-link:hover {
+      text-decoration: underline;
+    }
+
+    .register-image img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      .register-page {
+        padding: 20px 0;
+      }
+
+      .register-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .register-card {
+        padding: 30px 20px;
+      }
+
+      .register-header h1 {
+        font-size: 28px;
+      }
+    }

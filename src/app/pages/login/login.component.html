@@ -1,0 +1,63 @@
+<div class="login-page fade-in">
+  <div class="container">
+    <div class="login-container">
+      <div class="login-card card">
+        <div class="login-header">
+          <h1>Welcome Back</h1>
+          <p>Sign in to your FoodHub account</p>
+        </div>
+
+        <form (ngSubmit)="onLogin()">
+          <div class="form-group">
+            <label class="form-label">Username</label>
+            <input 
+              type="text" 
+              class="form-input"
+              [(ngModel)]="username"
+              name="username"
+              placeholder="Enter your username"
+            />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <input 
+              type="password" 
+              class="form-input"
+              [(ngModel)]="password"
+              name="password"
+              placeholder="Enter your password"
+            />
+          </div>
+
+          <div class="error-message" *ngIf="loginError">
+            {{ loginError }}
+          </div>
+
+          <div class="success-message" *ngIf="loginSuccess">
+            {{ loginSuccess }}
+          </div>
+
+          <button type="submit" class="btn login-btn" [disabled]="isLogging">
+            <span *ngIf="!isLogging">Sign In</span>
+            <span *ngIf="isLogging" class="loading-text">
+              <span class="loading"></span>
+              Signing in...
+            </span>
+          </button>
+        </form>
+
+        <div class="login-footer">
+          <p>Don't have an account? 
+            <a routerLink="/register" class="register-link">Create one here</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="login-image">
+        <img src="https://images.pexels.com/photos/4252137/pexels-photo-4252137.jpeg?auto=compress&cs=tinysrgb&w=800" 
+             alt="Food delivery" />
+      </div>
+    </div>
+  </div>
+</div>

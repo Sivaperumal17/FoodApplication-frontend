@@ -1,0 +1,42 @@
+<h2>{{ shopName }} - Orders</h2>
+
+<table class="orders-table" *ngIf="orders.length > 0; else noData">
+  <thead>
+    <tr>
+      <th>Order ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Food Name</th>
+      <th>Quantity</th>
+      <th>Food Price</th>
+      <th>Total Price</th>
+      <th>Status</th>
+      <th>Action</th> <!-- New column -->
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let order of orders">
+      <td>{{ order.order_id }}</td>
+      <td>{{ order.username }}</td>
+      <td>{{ order.email }}</td>
+      <td>{{ order.food_name }}</td>
+      <td>{{ order.quantity }}</td>
+      <td>{{ order.food_price | currency:'INR' }}</td>
+      <td>{{ order.total_price | currency:'INR' }}</td>
+      <td>
+        <span [ngClass]="{
+            'status-pending': order.status === 'PENDING',
+            'status-approved': order.status === 'APPROVED',
+            'status-rejected': order.status === 'REJECTED'
+        }">{{ order.status }}</span>
+      </td>
+      <td>
+        <button class="update-btn" (click)="updateStatus(order)">Update Status</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<ng-template #noData>
+  <p>No orders available.</p>
+</ng-template>

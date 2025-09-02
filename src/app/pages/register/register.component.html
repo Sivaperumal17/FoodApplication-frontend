@@ -1,0 +1,78 @@
+<div class="register-page fade-in">
+  <div class="container">
+    <div class="register-container">
+      <div class="register-card card">
+        <div class="register-header">
+          <h1>Create Account</h1>
+          <p>Join FoodHub and start ordering delicious food</p>
+        </div>
+
+        <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
+          <div class="form-group">
+            <label>Username</label>
+            <input type="text" class="form-input" formControlName="username" placeholder="Enter username" />
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" class="form-input" formControlName="email" placeholder="Enter email" />
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-input" formControlName="phoneNumber" placeholder="Enter phone number" />
+          </div>
+
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" class="form-input" formControlName="password" placeholder="Enter password" />
+          </div>
+
+          <div class="form-group">
+            <label>Role</label>
+            <select class="form-input" formControlName="role">
+              <option value="">Select Role</option>
+              <option value="USER">User</option>
+              <option value="ADMIN">Admin</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Store Name (optional)</label>
+            <input type="text" class="form-input" formControlName="storeName" placeholder="Enter store name" />
+          </div>
+
+          <div class="form-group">
+            <label>Address</label>
+            <textarea class="form-input" formControlName="address" rows="3" placeholder="Enter address"></textarea>
+          </div>
+
+          <div class="error-message" *ngIf="registerError">
+            {{ registerError }}
+          </div>
+          <div class="success-message" *ngIf="registerSuccess">
+            {{ registerSuccess }}
+          </div>
+
+          <button type="submit" class="btn register-btn" [disabled]="isRegistering">
+            <span *ngIf="!isRegistering">Create Account</span>
+            <span *ngIf="isRegistering" class="loading-text">
+              <span class="loading"></span>
+              Creating account...
+            </span>
+          </button>
+        </form>
+
+        <div class="register-footer">
+          <p>Already have an account? 
+            <a routerLink="/login" class="login-link">Sign in here</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="register-image">
+        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Join FoodHub" />
+      </div>
+    </div>
+  </div>
+</div>
